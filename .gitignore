@@ -1,0 +1,18 @@
+# Environment variables - NEVER commit these
+.env
+tokens.json
+
+# Node dependencies - install with npm install
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# ChromaDB vector store (for RAG project too)
+chroma_db/
+
+# OS files
+.DS_Store
+Thumbs.db
